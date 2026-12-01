@@ -554,7 +554,7 @@ footer{background:#142c24;border-top:2px solid #a77b44}.signature{justify-conten
 <div class="project-preview"><img id="project-cover" src="./assets/project-cover.webp" loading="lazy" width="960" height="540" alt="غلاف دراسة تطوير أرض أجياد" hidden><iframe id="project-pdf" title="دراسة تطوير أرض أجياد بصيغة PDF" hidden></iframe></div>
 </section>
 </main>
-<footer><div class="wrap signature"><div><strong>المدير المالي: <span id="cv-anchor" class="cv-anchor" data-cv-state="closed">
+<footer hidden><div class="wrap signature"><div><strong>المدير المالي: <span id="cv-anchor" class="cv-anchor" data-cv-state="closed">
 <button id="cv-trigger" class="cv-trigger" type="button" aria-expanded="false" aria-controls="cv-panel" aria-label="مالك أبوريان، عرض السيرة الذاتية">مالك أبوريان</button><span class="profile-hover-smoke" aria-hidden="true"><i></i><i></i><i></i></span>
 </span></strong><small>المملكة العربية السعودية. الرياض</small></div></div></footer></div>
 <dialog id="cv-panel" class="cv-panel profile-card" aria-labelledby="cv-title">
@@ -931,7 +931,7 @@ window.addEventListener("afterprint",()=>{printExecutive=false});
 function preparePrint(){
  const scenarios=[model(inputs,"res"),model(inputs,"hotel")];
  const logo=el("print-logo").src;
- const signature='<div class="print-sign"><strong>المدير المالي: مالك أبوريان</strong><small>المملكة العربية السعودية. الرياض</small></div>';
+ const signature='';
  const page=(title,body,sign="")=>'<article class="print-page"><header><img src="'+logo+'" alt=""><div><small>دراسة تطوير أرض أجياد · مكة المكرمة</small><h2>'+title+'</h2></div></header>'+body+sign+'</article>';
  const extract=id=>el(id).querySelector("table").outerHTML;
  const funding=fundingMode==="upfront"?"ضخ كامل التكاليف غير الأرضية في بداية المشروع":"الضخ حسب العجز النقدي";
